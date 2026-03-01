@@ -1,0 +1,107 @@
+# ========================================
+# JobGen Bot — .gitignore для GitHub
+# ========================================
+
+# === СЕКРЕТЫ И КОНФИГУРАЦИЯ ===
+.env
+.env.local
+.env.*.local
+!.env.example           # Исключение: пример конфигурации без данных
+
+# === БАЗЫ ДАННЫХ ===
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# === ЛОГИ ===
+logs/
+*.log
+
+# === КОНФИГУРАЦИЯ ХОСТА ===
+com.jobgen.bot.plist
+*.plist
+jobgen_bot.service
+
+# === ВИРТУАЛЬНОЕ ОКРУЖЕНИЕ ===
+venv/
+env/
+.venv
+bin/
+include/
+lib/
+pyvenv.cfg
+
+# === BACKUP И TEMP ===
+# Игнорируем backup файлы: bot.txt, database.txt и т.д. но не требуемые файлы
+bot.txt
+database.txt
+models.txt
+payments.txt
+keyboards.txt
+result.txt
+*.bak
+*.old
+*~
+*.swp
+*.swo
+temp/
+tmp/
+.temp
+
+# === КЭШИРОВАННЫЕ ДАННЫЕ ===
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+
+# === IDE ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === СИСТЕМНЫЕ ===
+.DS_Store
+Thumbs.db
+.AppleDouble
+.TemporaryItems
+
+# === ВНУТРЕННИЕ ОТЧЕТЫ ===
+отчеты/
+
+# === MARKDOWN ДОКУМЕНТЫ (внутренние отчеты и планы) ===
+# Игнорируем все markdown файлы, кроме README.md
+*.md
+!README.md
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+
+# === IDE ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === СИСТЕМНЫЕ ===
+.DS_Store
+Thumbs.db
+.AppleDouble
+.TemporaryItems
+
+# === ВНУТРЕННИЕ ОТЧЕТЫ ===
+отчеты/
+
+# === MARKDOWN ДОКУМЕНТЫ (внутренние отчеты и планы) ===
+# Игнорируем все markdown файлы, кроме README.md
+*.md
+!README.md
